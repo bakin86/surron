@@ -1,0 +1,16 @@
+{
+  "name": "surron-full-json",
+  "version": "1.0.0",
+  "description": "Full Surron E-commerce with JSON file storage",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["json", "ecommerce", "surron"],
+  "author": "Gank",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
